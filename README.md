@@ -66,14 +66,23 @@ Time sync is also provided by Home Assistant.
 
 # Repository Structure
 /esphome
+
   fermcommander.yaml
+  
 /icons
+
   *.png
+  
 /fonts
+
   trebuc.ttf
+  
 /3dprints
+
   *.stl
+  
 README.md
+
 LICENSE
 
 # Installation
